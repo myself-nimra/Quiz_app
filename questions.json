@@ -1,0 +1,53 @@
+{
+  "ComputerFundamentals": [
+    { "q": "What does CPU stand for?", "options": ["Central Process Unit", "Central Processing Unit", "Computer Processing Utility", "Central Peripheral Unit"], "answer": "Central Processing Unit" },
+    { "q": "Which number system is binary based?", "options": ["Base 8", "Base 16", "Base 2", "Base 10"], "answer": "Base 2" },
+    { "q": "Which memory is volatile?", "options": ["Hard Disk", "ROM", "RAM", "Flash"], "answer": "RAM" },
+    { "q": "What is the brain of the computer?", "options": ["ALU", "CU", "CPU", "Memory"], "answer": "CPU" },
+    { "q": "Which device is an input device?", "options": ["Monitor", "Printer", "Keyboard", "Speaker"], "answer": "Keyboard" },
+    { "q": "Which programming language is considered the 'mother of all languages'?", "options": ["C", "Java", "Python", "Assembly"], "answer": "C" },
+    { "q": "Which topology connects all devices to a single central hub?", "options": ["Ring", "Star", "Bus", "Mesh"], "answer": "Star" },
+    { "q": "What does IP stand for?", "options": ["Internet Protocol", "Internal Program", "Instant Processing", "Input Protocol"], "answer": "Internet Protocol" },
+    { "q": "Which logic gate outputs true only if all inputs are true?", "options": ["OR", "AND", "NOT", "XOR"], "answer": "AND" },
+    { "q": "What is the full form of URL?", "options": ["Uniform Resource Locator", "Universal Record Locator", "Unified Routing Link", "User Resource Link"], "answer": "Uniform Resource Locator" }
+  ],
+
+  "ObjectOrientedProgramming": [
+    { "q": "Which principle of OOP allows a class to reuse code from another class?", "options": ["Polymorphism", "Encapsulation", "Inheritance", "Abstraction"], "answer": "Inheritance" },
+    { "q": "Which OOP principle hides internal details and shows only essentials?", "options": ["Encapsulation", "Abstraction", "Polymorphism", "Inheritance"], "answer": "Abstraction" },
+    { "q": "Which OOP concept means one function with many forms?", "options": ["Encapsulation", "Inheritance", "Polymorphism", "Abstraction"], "answer": "Polymorphism" },
+    { "q": "A class that cannot be instantiated is called?", "options": ["Final Class", "Concrete Class", "Abstract Class", "Static Class"], "answer": "Abstract Class" },
+    { "q": "Which principle ensures data hiding inside a class?", "options": ["Abstraction", "Inheritance", "Encapsulation", "Polymorphism"], "answer": "Encapsulation" },
+    { "q": "Which function is automatically called when an object is created?", "options": ["Destructor", "Constructor", "Main", "Init"], "answer": "Constructor" },
+    { "q": "Which function is called when an object is destroyed?", "options": ["Destructor", "Finalize", "Delete", "Dispose"], "answer": "Destructor" },
+    { "q": "Which OOP principle allows objects to be treated as instances of their parent class?", "options": ["Polymorphism", "Abstraction", "Inheritance", "Encapsulation"], "answer": "Polymorphism" },
+    { "q": "Which keyword is used in Java for inheritance?", "options": ["inherits", "super", "extends", "class"], "answer": "extends" },
+    { "q": "Which operator is used in C++ to define a class member outside class?", "options": [".", "::", "->", ":"], "answer": "::" }
+  ],
+
+  "AlgorithmsAndDS": [
+    { "q": "Which data structure works on LIFO principle?", "options": ["Queue", "Stack", "Array", "Linked List"], "answer": "Stack" },
+    { "q": "Which sorting algorithm is fastest on average?", "options": ["Bubble Sort", "Quick Sort", "Selection Sort", "Insertion Sort"], "answer": "Quick Sort" },
+    { "q": "Which data structure is used for implementing recursion?", "options": ["Queue", "Stack", "Tree", "Heap"], "answer": "Stack" },
+    { "q": "What is the time complexity of binary search?", "options": ["O(n)", "O(n log n)", "O(log n)", "O(1)"], "answer": "O(log n)" },
+    { "q": "Which traversal uses a queue?", "options": ["DFS", "Inorder", "BFS", "Postorder"], "answer": "BFS" },
+    { "q": "Which data structure is best for priority scheduling?", "options": ["Queue", "Priority Queue", "Array", "Stack"], "answer": "Priority Queue" },
+    { "q": "Which algorithm is used for shortest path?", "options": ["Dijkstra", "DFS", "Prim", "Kruskal"], "answer": "Dijkstra" },
+    { "q": "Which data structure allows O(1) lookup on average?", "options": ["Array", "Stack", "Queue", "Hash Table"], "answer": "Hash Table" },
+    { "q": "Which is not a stable sorting algorithm?", "options": ["Merge Sort", "Bubble Sort", "Insertion Sort", "Selection Sort"], "answer": "Selection Sort" },
+    { "q": "Which traversal visits left subtree, root, right subtree?", "options": ["Preorder", "Inorder", "Postorder", "Level Order"], "answer": "Inorder" }
+  ],
+
+  "WebTechnologies": [
+    { "q": "Which HTML tag is used for the largest heading?", "options": ["<h1>", "<h6>", "<title>", "<head>"], "answer": "<h1>" },
+    { "q": "Which CSS property changes text color?", "options": ["font-color", "background-color", "color", "text-style"], "answer": "color" },
+    { "q": "Which JS method selects an element by ID?", "options": ["getElementById()", "querySelectorAll()", "getElementsByClassName()", "getElementByTagName()"], "answer": "getElementById()" },
+    { "q": "What does HTTP 404 mean?", "options": ["Success", "Redirect", "Not Found", "Server Error"], "answer": "Not Found" },
+    { "q": "Which is a JavaScript framework?", "options": ["Django", "Laravel", "Flask", "React"], "answer": "React" },
+    { "q": "Which HTML tag defines a table row?", "options": ["<td>", "<tr>", "<th>", "<table>"], "answer": "<tr>" },
+    { "q": "Which CSS property is used to make text bold?", "options": ["font-weight", "font-style", "text-bold", "weight"], "answer": "font-weight" },
+    { "q": "Which HTML attribute is used for inline styles?", "options": ["style", "css", "inline", "design"], "answer": "style" },
+    { "q": "Which HTTP status means success?", "options": ["200", "301", "400", "500"], "answer": "200" },
+    { "q": "Which company developed JavaScript?", "options": ["Microsoft", "Netscape", "Oracle", "Google"], "answer": "Netscape" }
+  ]
+}
